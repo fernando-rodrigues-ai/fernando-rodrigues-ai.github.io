@@ -1,47 +1,304 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Política de Privacidade - CustoReal & Split</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — CustoReal &amp; Split</title>
+  <meta name="description" content="Política de Privacidade e Termos de Uso do aplicativo CustoReal &amp; Split — Simulador prático de CBS, IBS, Imposto Seletivo e Split Payment." />
   <style>
-    body { margin: 0; font-family: Arial, sans-serif; background: #0f172a; color: #e2e8f0; line-height: 1.6; }
-    main { max-width: 800px; margin: auto; padding: 40px 20px; }
-    h1, h2 { color: #38bdf8; }
-    a { color: #38bdf8; }
+    :root {
+      --primary: #0F2942;
+      --primary-light: #1E4976;
+      --accent: #0284C7;
+      --accent-soft: #E0F2FE;
+      --bg: #F4F7FA;
+      --surface: #FFFFFF;
+      --border: #DCE4EE;
+      --text: #0F172A;
+      --muted: #475569;
+      --success: #059669;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: #FFFFFF;
+      padding: 40px 20px 36px;
+      border-bottom: 3px solid var(--accent);
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.2);
+      border: 1px solid rgba(125, 211, 252, 0.5);
+      color: #BAE6FD;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      letter-spacing: -0.3px;
+    }
+
+    header p {
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 15px;
+    }
+
+    main {
+      padding: 28px 20px 56px;
+    }
+
+    .summary-box {
+      background: var(--accent-soft);
+      border: 1px solid rgba(2, 132, 199, 0.35);
+      border-left: 4px solid var(--accent);
+      border-radius: 4px;
+      padding: 16px 18px;
+      margin-bottom: 22px;
+    }
+
+    .summary-box strong {
+      color: var(--primary);
+      display: block;
+      margin-bottom: 4px;
+      font-size: 15px;
+    }
+
+    .summary-box p {
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    .card h2 {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card p {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card ul {
+      margin: 8px 0 8px 20px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    .card li {
+      margin-bottom: 6px;
+    }
+
+    .divider-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--primary);
+      margin: 32px 0 14px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 20px;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
   </style>
 </head>
 <body>
+  <header>
+    <div class="container">
+      <div class="badge">CustoReal &amp; Split</div>
+      <h1>Política de Privacidade e Termos de Uso</h1>
+      <p>Última atualização: 14 de dezembro de 2026 &middot; Aplicativo mobile (Android / iOS)</p>
+    </div>
+  </header>
+
   <main>
-    <h1>Política de Privacidade - CustoReal & Split</h1>
-    <p>Última atualização: 13 de dezembro de 2026</p>
+    <div class="container">
+      <div class="summary-box">
+        <strong>Resumo em linguagem direta</strong>
+        <p>
+          O aplicativo <strong>CustoReal &amp; Split</strong>, desenvolvido por Rodrigues Tech
+          (Fernando Rodrigues Fonseca), funciona localmente no seu aparelho.
+          Não exigimos cadastro, não coletamos dados pessoais, não enviamos seus números ou arquivos XML
+          de notas fiscais para nenhum servidor externo e não exibimos anúncios com rastreadores.
+        </p>
+      </div>
 
-    <p>Esta política explica como o aplicativo CustoReal & Split, desenvolvido por Rodrigues Tech (Fernando Rodrigues Fonseca), trata as informações dos usuários.</p>
+      <section class="card">
+        <h2>1. Dados armazenados localmente no seu dispositivo</h2>
+        <p>
+          As informações inseridas pelo usuário ficam guardadas na memória do aparelho e não são enviadas para nós. Se o backup do Android estiver ligado, o sistema pode guardar uma cópia na conta Google do próprio usuário:
+        </p>
+        <ul>
+          <li>Valores e parâmetros digitados nas calculadoras (compras, Split Payment, precificação, impostos e comparador de regimes);</li>
+          <li>Simulações salvas voluntariamente no <strong>Histórico Offline</strong>;</li>
+          <li>Dados opcionais do <strong>Timbre / Marca Própria</strong> (nome do escritório ou empresa, responsável, cargo/CRC e contato) utilizados apenas para compor os relatórios em PDF gerados no dispositivo.</li>
+        </ul>
+      </section>
 
-    <h2>1. Dados coletados</h2>
-    <p>O aplicativo não coleta, não armazena em servidores e não compartilha dados pessoais. Não é necessário criar conta ou fazer login para usar o app.</p>
+      <section class="card">
+        <h2>2. Leitura de arquivos XML (NF-e e NFS-e)</h2>
+        <p>
+          Quando o usuário escolhe ou compartilha arquivos XML de notas fiscais (NF-e modelo 55 ou NFS-e Padrão Nacional)
+          a partir do aparelho, WhatsApp, e-mail ou gerenciador de arquivos, a leitura e o cálculo dos créditos de
+          impostos ocorrem <strong>100% localmente no dispositivo</strong>.
+        </p>
+        <p>
+          O conteúdo dos arquivos XML nunca é enviado, copiado ou armazenado em servidores externos.
+        </p>
+      </section>
 
-    <h2>2. Dados armazenados no dispositivo</h2>
-    <p>As informações que você digita no app, como valores, fornecedores e cálculos, ficam salvas apenas no seu próprio celular. Nós não temos acesso a esses dados. Se você desinstalar o app, esses dados são apagados.</p>
+      <section class="card">
+        <h2>3. Coleta de dados, permissões e compartilhamento</h2>
+        <p>
+          O <strong>CustoReal &amp; Split</strong> não coleta nome, CPF/CNPJ, e-mail, localização, contatos,
+          identificadores de publicidade ou dados de faturamento do usuário.
+        </p>
+        <p>
+          Os arquivos PDF e resumos em texto gerados pelo aplicativo só são compartilhados com terceiros
+          (como WhatsApp, e-mail, Google Drive ou impressora) quando o próprio usuário aciona manualmente
+          a função de exportar ou compartilhar.
+        </p>
+      </section>
 
-    <h2>3. Assinaturas e pagamentos</h2>
-    <p>A assinatura da versão Pro é processada pelo Google Play. Os dados de pagamento são tratados exclusivamente pelo Google, conforme a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>. Nós não recebemos nem armazenamos dados do seu cartão.</p>
+      <section class="card">
+        <h2>Atualização das alíquotas pela internet</h2>
+        <p>
+          Ao abrir, o aplicativo baixa um arquivo público com as alíquotas de CBS e IBS, hospedado no GitHub.
+          É apenas um download: nenhum valor digitado, nota fiscal ou dado pessoal é enviado pelo aplicativo.
+          Como em qualquer acesso à internet, o GitHub recebe o endereço IP da conexão. Sem internet, o
+          aplicativo usa as últimas alíquotas salvas no aparelho.
+        </p>
+      </section>
 
-    <h2>4. Análise e rastreamento</h2>
-    <p>O aplicativo não usa ferramentas de análise, rastreamento ou publicidade.</p>
+      <section class="card">
+        <h2>4. Assinaturas e pagamentos (Plano Pro)</h2>
+        <p>
+          As assinaturas do Plano Pro são compradas e cobradas pelo <strong>Google Play</strong>, seguindo a
+          política de privacidade do Google. O aplicativo consulta o Google Play apenas para saber se há uma
+          assinatura ativa e guarda essa resposta no aparelho. O aplicativo não tem acesso a números de cartão
+          de crédito ou dados bancários.
+        </p>
+        <p>
+          Quando houver dias grátis, eles valem uma vez por conta, e a cobrança começa no fim deles se você
+          não cancelar antes. A assinatura (mensal ou anual) renova automaticamente até ser cancelada em
+          <em>Google Play &gt; Pagamentos e assinaturas</em>. Depois do cancelamento, o Plano Pro continua ativo
+          até o fim do período pago. Reembolsos seguem as regras do Google Play e a lei brasileira.
+        </p>
+      </section>
 
-    <h2>5. Crianças</h2>
-    <p>O aplicativo não é direcionado a menores de 13 anos e não coleta dados de crianças.</p>
+      <section class="card">
+        <h2>5. Controle, exclusão de dados e LGPD</h2>
+        <p>
+          Em conformidade com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD),
+          o usuário tem controle total sobre os dados armazenados localmente:
+        </p>
+        <ul>
+          <li>É possível apagar qualquer simulação salva no Histórico ou limpar o Timbre/Marca Própria diretamente pelo aplicativo a qualquer momento;</li>
+          <li>Ao desinstalar o aplicativo ou limpar os dados do app nas configurações do sistema operacional, as informações saem do aparelho. Cópias do backup do Android são controladas pelo usuário na própria conta Google.</li>
+        </ul>
+      </section>
 
-    <h2>6. Seus direitos (LGPD)</h2>
-    <p>Como não coletamos dados pessoais, não mantemos informações suas. Em caso de dúvidas sobre privacidade, entre em contato pelo e-mail abaixo.</p>
+      <section class="card">
+        <h2>6. Crianças e alterações nesta política</h2>
+        <p>
+          O aplicativo não é direcionado a menores de 13 anos e não coleta dados de crianças.
+        </p>
+        <p>
+          Esta política pode ser atualizada. A versão mais recente sempre estará disponível nesta página.
+        </p>
+      </section>
 
-    <h2>7. Alterações nesta política</h2>
-    <p>Esta política pode ser atualizada. A versão mais recente sempre estará disponível nesta página.</p>
+      <section class="card">
+        <h2>7. Contato do desenvolvedor</h2>
+        <p><strong>Rodrigues Tech</strong> — Fernando Rodrigues Fonseca</p>
+        <p>
+          Em caso de dúvidas sobre esta Política de Privacidade, sugestões ou suporte técnico, entre em contato pelo e-mail:
+          <a href="mailto:fernandorodrigues.mkt@hotmail.com">fernandorodrigues.mkt@hotmail.com</a>.
+        </p>
+      </section>
 
-    <h2>8. Contato</h2>
-    <p>Rodrigues Tech - Fernando Rodrigues Fonseca<br>
-    E-mail: <a href="mailto:fernandorodrigues.mkt@hotmail.com">fernandorodrigues.mkt@hotmail.com</a></p>
+      <h2 class="divider-title">Termos de Uso e Aviso Legal</h2>
+
+      <section class="card">
+        <h2>Finalidade das simulações e responsabilidade</h2>
+        <p>
+          O <strong>CustoReal &amp; Split</strong> é uma ferramenta prática de simulação e apoio à decisão
+          comercial e financeira para cenários da Reforma Tributária (CBS, IBS, Imposto Seletivo, Split Payment
+          e Simples Nacional).
+        </p>
+        <p>
+          As alíquotas de referência pré-configuradas têm caráter estimativo e podem sofrer alterações por
+          regulamentação federal, estadual ou municipal. Todos os percentuais são editáveis pelo usuário em
+          <em>Ajustes avançados</em> para refletir a realidade da sua operação.
+        </p>
+        <p>
+          Os resultados gerados têm natureza gerencial e estimativa, não substituindo a apuração fiscal oficial
+          nem o parecer técnico de um profissional de contabilidade ou consultor tributário habilitado.
+        </p>
+      </section>
+    </div>
   </main>
+
+  <footer>
+    &copy; 2026 CustoReal &amp; Split &middot; Todos os direitos reservados.
+  </footer>
 </body>
 </html>
